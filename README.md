@@ -10,7 +10,7 @@
 **SDE · IoT Specialist · B.Tech Computer Science @ Christ University**
 
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0f?style=for-the-badge&logo=linkedin&logoColor=5b9aff)](https://linkedin.com/in/jerlfrin-jg-9a82ab363/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0f?style=for-the-badge&logo=linkedin&logoColor=5b9aff)](www.linkedin.com/in/jerlfrin-j-g-9a82ab363)
 [![Email](https://img.shields.io/badge/Email-0a0a0f?style=for-the-badge&logo=gmail&logoColor=ff6b6b)](mailto:jerlfrinjg@gmail.com)
 
 </div>
